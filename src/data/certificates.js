@@ -5,7 +5,7 @@ export const certificatesData = [
     provider: "Dicoding Academy Indonesia",
     date: "2024",
     tagKey: "certificates.tag_course",
-    imageUrl: "/public/Sertifikat Dicoding_dasar_pemograman_web.jpg"
+    imageUrl: "/Sertifikat Dicoding_dasar_pemograman_web.jpg"
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ export const certificatesData = [
     provider: "Dicoding Academy Indonesia",
     date: "2024",
     tagKey: "certificates.tag_course",
-    imageUrl: "/public/Belajardasarpemogramanjs.jpg"
+    imageUrl: "/Belajardasarpemogramanjs.jpg"
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ export const certificatesData = [
     provider: "Dicoding Academy Indonesia",
     date: "2024",
     tagKey: "certificates.tag_course",
-    imageUrl: "/public/belajardasarai.jpg"
+    imageUrl: "/belajardasarai.jpg"
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ export const certificatesData = [
     provider: "K3 E-Learning Program",
     date: "2024",
     tagKey: "certificates.tag_course",
-    imageUrl: "/public/Sertifikat K3.jpg"
+    imageUrl: "/Sertifikat K3.jpg"
   },
   {
     id: 5,
@@ -37,7 +37,7 @@ export const certificatesData = [
     provider: "Moonsonsim Indonesia & PDAM Tirta Pakuan",
     date: "2024",
     tagKey: "certificates.tag_competition",
-    imageUrl: "/public/munsun1.png"
+    imageUrl: "/munsun1.png"
   },
   {
     id: 6,
@@ -45,7 +45,7 @@ export const certificatesData = [
     provider: "Universitas Pakuan",
     date: "2024",
     tagKey: "certificates.tag_competition",
-    imageUrl: "/public/munsun3.png"
+    imageUrl: "/munsun3.png"
   }
 ];
 
