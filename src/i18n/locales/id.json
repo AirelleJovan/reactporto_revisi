@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "contact": "Kontak"
+  },
+  "hero": {
+    "greeting": "Halo, saya",
+    "role_typing": [
+      "Siswa PPL SMK Wikrama",
+      "Fullstack Student",
+      "Calon Fullstack Engineer",
+      "Antusias Flutter & React"
+    ],
+    "intro": "Saya adalah siswa jurusan Pengembangan Perangkat Lunak (PPL) di SMK Wikrama Bogor berusia 16 tahun. Berfokus mempelajari pengembangan aplikasi web dan mobile untuk menjadi seorang Fullstack Engineer.",
+    "cta_projects": "Lihat Proyek",
+    "cta_contact": "Hubungi Saya"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "subtitle": "Profil & Perjalanan Pendidikan",
+    "greeting": "Hi, Saya Jovan!",
+    "bio_1": "Nama saya Airell Jovan Taruna Sembiring, seorang siswa SMK Wikrama Bogor berusia 16 tahun yang mengambil jurusan Pengembangan Perangkat Lunak (PPL). Saya bertekad untuk berkembang menjadi seorang Fullstack Engineer professional.",
+    "bio_2": "Dengan lebih dari 1 tahun pengalaman coding aktif, saya telah menyelesaikan berbagai proyek aplikasi web dan mobile. Saya menyukai tantangan dalam merancang antarmuka yang bersih sekaligus membangun backend yang handal.",
+    "school_info": "Sekolah",
+    "school_name": "SMK Wikrama Bogor",
+    "major_info": "Jurusan",
+    "major_name": "Pengembangan Perangkat Lunak (PPL)",
+    "location_info": "Lokasi",
+    "location_name": "Bogor, Indonesia",
+    "age_info": "Umur",
+    "age_value": "16 Tahun",
+    "timeline_title": "Perjalanan Pendidikan",
+    "timeline_1_title": "SEKOLAH DASAR KESATUAN BOGOR",
+    "timeline_1_desc": "Pendidikan sekolah dasar. Tahun-tahun awal membangun fondasi belajar.",
+    "timeline_2_title": "SEKOLAH MENENGAH PERTAMA DIAN HARAPAN BOGOR",
+    "timeline_2_desc": "Pendidikan sekolah menengah pertama. Aktif mengikuti kegiatan sekolah dan pembelajaran.",
+    "timeline_3_title": "SEKOLAH MENENGAH KEJURUAN WIKRAMA BOGOR",
+    "timeline_3_desc": "Pendidikan sekolah menengah kejuruan jurusan Pengembangan Perangkat Lunak (PPL). Fokus belajar Frontend & Fullstack.",
+    "languages_title": "Bahasa yang Dikuasai",
+    "languages": {
+      "id": "Bahasa Indonesia",
+      "id_level": "Native",
+      "en": "Bahasa Inggris",
+      "en_level": "Intermediate",
+      "de": "Bahasa Jerman",
+      "de_level": "Basic"
+    }
+  },
+  "skills": {
+    "title": "Keahlian Saya",
+    "subtitle": "Teknologi dan kemampuan yang saya pelajari",
+    "hard_skills": "Hard Skills",
+    "soft_skills": "Soft Skills",
+    "tools_tech": "Tools / Teknologi"
+  },
+  "projects": {
+    "title": "Proyek Saya",
+    "subtitle": "Kumpulan aplikasi yang saya buat selama masa belajar",
+    "github": "Lihat di GitHub",
+    "load_more": "Muat Lebih Banyak",
+    "show_less": "Tampilkan Lebih Sedikit",
+    "title_1": "Fashion Web",
+    "desc_1": "Website fashion menggunakan PHP.",
+    "title_2": "Voting App",
+    "desc_2": "Aplikasi voting menggunakan Laravel/Blade.",
+    "title_3": "Profil Diri Flutter",
+    "desc_3": "Aplikasi profil diri menggunakan Flutter.",
+    "title_4": "Tix ID",
+    "desc_4": "Aplikasi tiket menggunakan Laravel/Blade.",
+    "title_5": "Aplikasi Tiket Konser",
+    "desc_5": "Aplikasi tiket konser menggunakan PHP."
+  },
+  "certificates": {
+    "title": "Sertifikasi",
+    "subtitle": "Kursus dan penghargaan kompetensi yang saya raih selama belajar",
+    "tag_course": "Kursus",
+    "tag_competition": "Kompetisi",
+    "tag_workshop": "Workshop"
+  },
+  "contact": {
+    "title": "Hubungi Saya",
+    "subtitle": "Kirimkan pesan atau mari berdiskusi tentang proyek!",
+    "name_label": "Nama Lengkap",
+    "name_placeholder": "Masukkan nama Anda",
+    "email_label": "Alamat Email",
+    "email_placeholder": "nama@email.com",
+    "message_label": "Pesan",
+    "message_placeholder": "Tulis pesan Anda di sini...",
+    "btn_send": "Kirim Pesan",
+    "btn_sending": "Mengirim...",
+    "success_msg": "Pesan Anda berhasil dikirim!",
+    "error_msg": "Harap isi semua kolom dengan benar.",
+    "connect_title": "Informasi Kontak",
+    "connect_desc": "Hubungi saya melalui formulir di samping, atau hubungi langsung menggunakan detail kontak berikut.",
+    "location_card": "Lokasi",
+    "email_card": "Email Langsung"
+  },
+  "footer": {
+    "built_with": "Didesain & dibangun oleh Airell Jovan. Wikrama PPL Student.",
+    "rights": "Hak Cipta Dilindungi."
+  }
+}

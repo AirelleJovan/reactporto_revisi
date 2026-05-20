@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I am",
+    "role_typing": [
+      "Wikrama Software Student",
+      "Fullstack Student",
+      "Aspiring Fullstack Engineer",
+      "Flutter & React Enthusiast"
+    ],
+    "intro": "I am a 16 years old Software Development (PPL) student at SMK Wikrama Bogor. Focus on web and mobile app development to become a professional Fullstack Engineer.",
+    "cta_projects": "View Projects",
+    "cta_contact": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "My Profile & Educational Journey",
+    "greeting": "Hi, I'm Jovan!",
+    "bio_1": "My name is Airell Jovan Taruna Sembiring, a 16 years old Software Development (PPL) student at SMK Wikrama Bogor. I am driven to learn and grow into a professional Fullstack Engineer.",
+    "bio_2": "With over 1 year of active coding experience, I have built various web and mobile applications. I enjoy the challenges of designing clean UI and establishing reliable backend services.",
+    "school_info": "School",
+    "school_name": "SMK Wikrama Bogor",
+    "major_info": "Major",
+    "major_name": "Software Development (PPL)",
+    "location_info": "Location",
+    "location_name": "Bogor, Indonesia",
+    "age_info": "Age",
+    "age_value": "16 Years Old",
+    "timeline_title": "Educational Journey",
+    "timeline_1_title": "SEKOLAH DASAR KESATUAN BOGOR",
+    "timeline_1_desc": "Elementary school education. Foundational study years.",
+    "timeline_2_title": "SEKOLAH MENENGAH PERTAMA DIAN HARAPAN BOGOR",
+    "timeline_2_desc": "Junior high school education. Active involvement in school activities and studies.",
+    "timeline_3_title": "SEKOLAH MENENGAH KEJURUAN WIKRAMA BOGOR",
+    "timeline_3_desc": "Vocational high school majoring in Software Development (PPL). Focusing on Frontend & Fullstack development.",
+    "languages_title": "Languages Spoken",
+    "languages": {
+      "id": "Indonesian",
+      "id_level": "Native",
+      "en": "English",
+      "en_level": "Intermediate",
+      "de": "German",
+      "de_level": "Basic"
+    }
+  },
+  "skills": {
+    "title": "My Skills",
+    "subtitle": "Technologies and abilities I have learned",
+    "hard_skills": "Hard Skills",
+    "soft_skills": "Soft Skills",
+    "tools_tech": "Tools / Tech"
+  },
+  "projects": {
+    "title": "My Projects",
+    "subtitle": "A collection of apps I've built during my study",
+    "github": "View on GitHub",
+    "load_more": "Load More",
+    "show_less": "Show Less",
+    "title_1": "Fashion Web",
+    "desc_1": "A fashion website built using PHP.",
+    "title_2": "Voting App",
+    "desc_2": "A voting application built with Laravel and Blade templates.",
+    "title_3": "Flutter Profile App",
+    "desc_3": "A personal profile application developed using Flutter.",
+    "title_4": "Tix ID",
+    "desc_4": "A ticket booking application developed with Laravel and Blade.",
+    "title_5": "Concert Ticket App",
+    "desc_5": "A concert ticket booking web application built using PHP."
+  },
+  "certificates": {
+    "title": "Certifications",
+    "subtitle": "Courses and competence awards I have earned during my journey",
+    "tag_course": "Course",
+    "tag_competition": "Competition",
+    "tag_workshop": "Workshop"
+  },
+  "contact": {
+    "title": "Contact Me",
+    "subtitle": "Get in touch or let's discuss project collaborations!",
+    "name_label": "Full Name",
+    "name_placeholder": "Enter your name",
+    "email_label": "Email Address",
+    "email_placeholder": "name@email.com",
+    "message_label": "Message",
+    "message_placeholder": "Write your message here...",
+    "btn_send": "Send Message",
+    "btn_sending": "Sending...",
+    "success_msg": "Your message was sent successfully!",
+    "error_msg": "Please fill out all fields correctly.",
+    "connect_title": "Contact Details",
+    "connect_desc": "Feel free to reach out using the form, or reach out directly using the following options.",
+    "location_card": "Location",
+    "email_card": "Direct Email"
+  },
+  "footer": {
+    "built_with": "Designed & built by Airell Jovan. Wikrama PPL Student.",
+    "rights": "All Rights Reserved."
+  }
+}
