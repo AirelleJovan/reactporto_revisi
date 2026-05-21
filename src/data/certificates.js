@@ -11,7 +11,7 @@ export const certificatesData = [
     id: 2,
     title: "Dicoding Certificate – Basic JavaScript Programming",
     provider: "Dicoding Academy Indonesia",
-    date: "2024",
+    date: "2025",
     tagKey: "certificates.tag_course",
     imageUrl: "/Belajardasarpemogramanjs.jpg"
   },
@@ -19,7 +19,7 @@ export const certificatesData = [
     id: 3,
     title: "Dicoding Certificate – Basic Artificial Intelligence",
     provider: "Dicoding Academy Indonesia",
-    date: "2024",
+    date: "2025",
     tagKey: "certificates.tag_course",
     imageUrl: "/belajardasarai.jpg"
   },
@@ -35,7 +35,7 @@ export const certificatesData = [
     id: 5,
     title: "1st Place – BSC X Tirta Pakuan Moonsonsim Business Simulations",
     provider: "Moonsonsim Indonesia & PDAM Tirta Pakuan",
-    date: "2024",
+    date: "2025",
     tagKey: "certificates.tag_competition",
     imageUrl: "/munsun1.png"
   },
@@ -43,7 +43,7 @@ export const certificatesData = [
     id: 6,
     title: "3rd Place – Entrepreneurship Category, Business Simulation Competition (BIIFEST)",
     provider: "Universitas Pakuan",
-    date: "2024",
+    date: "2026",
     tagKey: "certificates.tag_competition",
     imageUrl: "/munsun3.png"
   }
