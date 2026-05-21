@@ -12,7 +12,7 @@ export const profileData = {
   yearsCoding: "1+",
   projectsCount: "6+",
   mainStack: ["Flutter", "React", "Express"],
-  
+
   // Educational journey timeline
   timeline: [
     {
