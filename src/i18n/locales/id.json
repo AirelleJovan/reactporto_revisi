@@ -15,7 +15,8 @@
     ],
     "intro": "Saya adalah siswa jurusan Pengembangan Perangkat Lunak (PPL) di SMK Wikrama Bogor berusia 16 tahun. Berfokus mempelajari pengembangan aplikasi web dan mobile untuk menjadi seorang Fullstack Engineer.",
     "cta_projects": "Lihat Proyek",
-    "cta_contact": "Hubungi Saya"
+    "cta_contact": "Hubungi Saya",
+    "download_cv": "Unduh CV"
   },
   "about": {
     "title": "Tentang Saya",
@@ -46,7 +47,8 @@
       "en_level": "Intermediate",
       "de": "Bahasa Jerman",
       "de_level": "Basic"
-    }
+    },
+    "download_cv": "Unduh CV"
   },
   "skills": {
     "title": "Keahlian Saya",
@@ -70,7 +72,10 @@
     "title_4": "Tix ID",
     "desc_4": "Aplikasi tiket menggunakan Laravel/Blade.",
     "title_5": "Aplikasi Tiket Konser",
-    "desc_5": "Aplikasi tiket konser menggunakan PHP."
+    "desc_5": "Aplikasi tiket konser menggunakan PHP.",
+    "filter_all": "Semua",
+    "filter_web": "Aplikasi Web",
+    "filter_mobile": "Aplikasi Mobile"
   },
   "certificates": {
     "title": "Sertifikasi",
@@ -95,10 +100,16 @@
     "connect_title": "Informasi Kontak",
     "connect_desc": "Hubungi saya melalui formulir di samping, atau hubungi langsung menggunakan detail kontak berikut.",
     "location_card": "Lokasi",
-    "email_card": "Email Langsung"
+    "email_card": "Email Langsung",
+    "web3_error": "Gagal mengirim pesan. Silakan coba kembali."
   },
   "footer": {
     "built_with": "Didesain & dibangun oleh Airell Jovan. Wikrama PPL Student.",
     "rights": "Hak Cipta Dilindungi."
+  },
+  "notfound": {
+    "title": "Halaman Tidak Ditemukan",
+    "desc": "Halaman yang Anda cari tidak tersedia atau telah dipindahkan.",
+    "btn": "Kembali ke Beranda"
   }
 }

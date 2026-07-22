@@ -10,16 +10,21 @@ import { projectsData } from '../../data/projects';
 export const Projects = () => {
   const { t } = useTranslation();
   
-  // Show 5 projects initially, then "Load More" to show all 7
+  // Show 5 projects initially, then "Load More" to show all
   const INITIAL_VISIBLE_COUNT = 5;
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE_COUNT);
+  const [selectedCategory, setSelectedCategory] = useState('all');
 
-  const visibleProjects = projectsData.slice(0, visibleCount);
-  const hasMore = visibleCount < projectsData.length;
+  const filteredProjects = selectedCategory === 'all'
+    ? projectsData
+    : projectsData.filter(project => project.category === selectedCategory);
+
+  const visibleProjects = filteredProjects.slice(0, visibleCount);
+  const hasMore = visibleCount < filteredProjects.length;
 
   const handleToggleCount = () => {
     if (hasMore) {
-      setVisibleCount(projectsData.length);
+      setVisibleCount(filteredProjects.length);
     } else {
       setVisibleCount(INITIAL_VISIBLE_COUNT);
     }
@@ -54,6 +59,26 @@ export const Projects = () => {
           >
             {t('projects.subtitle')}
           </motion.p>
+        </div>
+
+        {/* Category Filters */}
+        <div className="flex flex-wrap justify-center gap-2.5 mb-10">
+          {['all', 'web', 'mobile'].map((cat) => (
+            <button
+              key={cat}
+              onClick={() => {
+                setSelectedCategory(cat);
+                setVisibleCount(INITIAL_VISIBLE_COUNT);
+              }}
+              className={`px-4.5 py-2 rounded-xl text-xs font-bold transition-all duration-300 border select-none cursor-pointer uppercase tracking-wider ${
+                selectedCategory === cat
+                  ? 'bg-brand-accent text-white border-brand-accent shadow-md shadow-brand-accent/15'
+                  : 'bg-brand-card hover:bg-brand-border/40 text-brand-muted hover:text-brand-text border-brand-border'
+              }`}
+            >
+              {t(`projects.filter_${cat}`)}
+            </button>
+          ))}
         </div>
 
         {/* Project List */}
@@ -123,7 +148,7 @@ export const Projects = () => {
         </div>
 
         {/* Load More Button */}
-        {projectsData.length > INITIAL_VISIBLE_COUNT && (
+        {filteredProjects.length > INITIAL_VISIBLE_COUNT && (
           <motion.div
             layout
             initial={{ opacity: 0 }}

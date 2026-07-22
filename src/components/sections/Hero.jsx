@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Terminal, Code2, Award, Briefcase } from 'lucide-react';
+import { ArrowRight, Terminal, Code2, Award, Briefcase, Download } from 'lucide-react';
 import { motion } from 'framer-motion';
 import Button from '../ui/Button';
 import TypingEffect from '../ui/TypingEffect';
@@ -101,6 +101,13 @@ export const Hero = () => {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </Link>
+            
+            <a href="/CV_Airelle Jovan Taruna Sembiring.pdf" download className="w-full sm:w-auto">
+              <Button variant="secondary" className="w-full sm:w-auto bg-brand-card hover:bg-brand-card/85 gap-1.5">
+                {t('hero.download_cv')}
+                <Download className="h-4 w-4 text-brand-accent/80" />
+              </Button>
+            </a>
             
             <Link to="/contact" className="w-full sm:w-auto">
               <Button variant="secondary" className="w-full sm:w-auto bg-brand-card hover:bg-brand-card/85">

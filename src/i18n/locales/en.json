@@ -15,7 +15,8 @@
     ],
     "intro": "I am a 16 years old Software Development (PPL) student at SMK Wikrama Bogor. Focus on web and mobile app development to become a professional Fullstack Engineer.",
     "cta_projects": "View Projects",
-    "cta_contact": "Contact Me"
+    "cta_contact": "Contact Me",
+    "download_cv": "Download CV"
   },
   "about": {
     "title": "About Me",
@@ -46,7 +47,8 @@
       "en_level": "Intermediate",
       "de": "German",
       "de_level": "Basic"
-    }
+    },
+    "download_cv": "Download CV"
   },
   "skills": {
     "title": "My Skills",
@@ -70,7 +72,10 @@
     "title_4": "Tix ID",
     "desc_4": "A ticket booking application developed with Laravel and Blade.",
     "title_5": "Concert Ticket App",
-    "desc_5": "A concert ticket booking web application built using PHP."
+    "desc_5": "A concert ticket booking web application built using PHP.",
+    "filter_all": "All",
+    "filter_web": "Web App",
+    "filter_mobile": "Mobile App"
   },
   "certificates": {
     "title": "Certifications",
@@ -95,10 +100,16 @@
     "connect_title": "Contact Details",
     "connect_desc": "Feel free to reach out using the form, or reach out directly using the following options.",
     "location_card": "Location",
-    "email_card": "Direct Email"
+    "email_card": "Direct Email",
+    "web3_error": "Failed to send message. Please try again."
   },
   "footer": {
     "built_with": "Designed & built by Airell Jovan. Wikrama PPL Student.",
     "rights": "All Rights Reserved."
+  },
+  "notfound": {
+    "title": "Page Not Found",
+    "desc": "The page you are looking for does not exist or has been moved.",
+    "btn": "Back to Home"
   }
 }

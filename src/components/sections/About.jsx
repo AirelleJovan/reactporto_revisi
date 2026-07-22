@@ -1,8 +1,9 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import { Calendar, Award, BookOpen, MapPin, GraduationCap, Globe, Code2 } from 'lucide-react';
+import { Calendar, Award, BookOpen, MapPin, GraduationCap, Globe, Code2, Download } from 'lucide-react';
 import { motion } from 'framer-motion';
 import Card from '../ui/Card';
+import Button from '../ui/Button';
 import { profileData } from '../../data/profile';
 
 export const About = () => {
@@ -205,6 +206,13 @@ export const About = () => {
                   </div>
                 </li>
               </ul>
+              
+              <a href="/CV_Airelle Jovan Taruna Sembiring.pdf" download className="w-full mt-6">
+                <Button variant="secondary" className="w-full bg-brand-border/30 hover:bg-brand-border/50 text-brand-text border-brand-border gap-1.5 py-2.5">
+                  {t('about.download_cv')}
+                  <Download className="h-4 w-4 text-brand-accent/80" />
+                </Button>
+              </a>
             </Card>
           </motion.div>
         </div>

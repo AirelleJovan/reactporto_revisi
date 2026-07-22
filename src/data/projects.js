@@ -7,6 +7,7 @@ export const projectsData = [
     descKey: 'projects.desc_1',
     tags: ['PHP', 'HTML5', 'CSS3', 'MySQL'],
     githubUrl: 'https://github.com/AirelleJovan/Fashion-web',
+    category: 'web',
     icon: Shirt,
     accent: 'text-rose-500'
   },
@@ -16,6 +17,7 @@ export const projectsData = [
     descKey: 'projects.desc_2',
     tags: ['Laravel', 'Blade', 'Tailwind CSS', 'MySQL'],
     githubUrl: 'https://github.com/AirelleJovan/evoting',
+    category: 'web',
     icon: CheckSquare,
     accent: 'text-indigo-500'
   },
@@ -25,6 +27,7 @@ export const projectsData = [
     descKey: 'projects.desc_3',
     tags: ['Flutter', 'Dart', 'Android/iOS'],
     githubUrl: 'https://github.com/AirelleJovan/profil_diri_flutter',
+    category: 'mobile',
     icon: Smartphone,
     accent: 'text-sky-500'
   },
@@ -34,6 +37,7 @@ export const projectsData = [
     descKey: 'projects.desc_4',
     tags: ['Laravel', 'Blade', 'Bootstrap', 'MySQL'],
     githubUrl: 'https://github.com/AirelleJovan/tixid',
+    category: 'web',
     icon: Ticket,
     accent: 'text-amber-500'
   },
@@ -43,6 +47,7 @@ export const projectsData = [
     descKey: 'projects.desc_5',
     tags: ['PHP', 'Vanilla CSS', 'JavaScript', 'MySQL'],
     githubUrl: 'https://github.com/AirelleJovan/aplikasi-tiket-konser',
+    category: 'web',
     icon: Ticket,
     accent: 'text-emerald-500'
   }

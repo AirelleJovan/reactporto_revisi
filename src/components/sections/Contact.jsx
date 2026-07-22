@@ -40,7 +40,7 @@ export const Contact = () => {
     }
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validate()) {
       toast.error(t('contact.error_msg'));
@@ -49,12 +49,37 @@ export const Contact = () => {
 
     setIsSubmitting(true);
     
-    // Simulate sending email (mock endpoint)
-    setTimeout(() => {
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: 'a62e5279-e6a4-43f5-993e-d8548c73178d',
+          name: formData.name,
+          email: formData.email,
+          message: formData.message,
+          subject: `New Portfolio Message from ${formData.name}`,
+          from_name: 'Portofolio Airell Jovan'
+        })
+      });
+      
+      const result = await response.json();
+      
+      if (result.success) {
+        toast.success(t('contact.success_msg'));
+        setFormData({ name: '', email: '', message: '' });
+      } else {
+        toast.error(result.message || t('contact.web3_error'));
+      }
+    } catch (error) {
+      console.error('Web3Forms Error:', error);
+      toast.error(t('contact.web3_error'));
+    } finally {
       setIsSubmitting(false);
-      toast.success(t('contact.success_msg'));
-      setFormData({ name: '', email: '', message: '' });
-    }, 1500);
+    }
   };
 
   return (
