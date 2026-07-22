@@ -37,7 +37,8 @@ export const certificatesData = [
     provider: "Moonsonsim Indonesia & PDAM Tirta Pakuan",
     date: "2025",
     tagKey: "certificates.tag_competition",
-    imageUrl: "/munsun1.png"
+    imageUrl: "/munsun1.png",
+    roleDescKey: "certificates.role_monsoonsim"
   },
   {
     id: 6,
@@ -45,7 +46,8 @@ export const certificatesData = [
     provider: "Universitas Pakuan",
     date: "2026",
     tagKey: "certificates.tag_competition",
-    imageUrl: "/munsun3.png"
+    imageUrl: "/munsun3.png",
+    roleDescKey: "certificates.role_monsoonsim"
   }
 ];
 

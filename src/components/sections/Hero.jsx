@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { ArrowRight, Terminal, Code2, Award, Briefcase, Download } from 'lucide-react';
@@ -10,6 +10,56 @@ import { profileData } from '../../data/profile';
 
 export const Hero = () => {
   const { t } = useTranslation();
+  const [isTerminal, setIsTerminal] = useState(false);
+  const [terminalInput, setTerminalInput] = useState('');
+  const [terminalHistory, setTerminalHistory] = useState([
+    { type: 'output', text: "Welcome to Jovan's interactive shell." },
+    { type: 'output', text: "Type 'help' to see available commands or 'exit' to switch back." }
+  ]);
+  const terminalEndRef = useRef(null);
+
+  useEffect(() => {
+    if (terminalEndRef.current) {
+      terminalEndRef.current.scrollIntoView({ behavior: 'smooth' });
+    }
+  }, [terminalHistory]);
+
+  const handleTerminalSubmit = (e) => {
+    e.preventDefault();
+    const cmd = terminalInput.trim().toLowerCase();
+    if (!cmd) return;
+
+    const newHistory = [...terminalHistory, { type: 'input', text: `visitor@jovan:~$ ${terminalInput}` }];
+
+    let response = '';
+    switch (cmd) {
+      case 'help':
+        response = `Available commands:\n  about    - Introduction about Jovan\n  skills   - Main developer tech stack\n  projects - Showcase of built applications\n  clear    - Clear terminal screen\n  exit     - Switch back to JSON code view`;
+        break;
+      case 'about':
+        response = `Airell Jovan Taruna Sembiring. 16 y/o student at SMK Wikrama Bogor majoring in Software Development (PPL). Aspiring Fullstack Engineer specializing in Flutter & React.`;
+        break;
+      case 'skills':
+        response = `Main Tech Stacks:\n  • Mobile    : Flutter, Dart\n  • Frontend  : React, HTML5/CSS3, JavaScript (ES6+)\n  • Backend   : Laravel, Express JS, MySQL, REST API\n  • Tools     : Git/GitHub, VS Code, Figma, Vite`;
+        break;
+      case 'projects':
+        response = `Projects Built:\n  1. Fashion Web (PHP, HTML5, CSS3, MySQL)\n  2. Voting App (Laravel, Blade, Tailwind CSS)\n  3. Profil Diri (Flutter, Dart)\n  4. Tix ID (Laravel, Blade, Bootstrap)\n  5. Tiket Konser (PHP, Vanilla CSS, JS)`;
+        break;
+      case 'clear':
+        setTerminalHistory([]);
+        setTerminalInput('');
+        return;
+      case 'exit':
+        setIsTerminal(false);
+        setTerminalInput('');
+        return;
+      default:
+        response = `bash: command not found: ${cmd}. Type 'help' for available commands.`;
+    }
+
+    setTerminalHistory([...newHistory, { type: 'output', text: response }]);
+    setTerminalInput('');
+  };
 
   // Floating shape animation properties
   const floatingShapes = [
@@ -160,80 +210,126 @@ export const Hero = () => {
         >
           <Card className="w-full max-w-md p-0 overflow-hidden shadow-xl border border-brand-border bg-brand-card/30 backdrop-blur-md">
             {/* Header bar */}
-            <div className="flex items-center justify-between px-4 py-2.5 bg-brand-border/20 border-b border-brand-border/40 select-none">
-              <div className="flex items-center gap-1.5">
+            <div className="flex items-center justify-between px-4 bg-brand-border/20 border-b border-brand-border/40 select-none">
+              <div className="flex items-center gap-1.5 py-3">
                 <div className="w-3 h-3 rounded-full bg-red-400/80" />
                 <div className="w-3 h-3 rounded-full bg-yellow-400/80" />
                 <div className="w-3 h-3 rounded-full bg-green-400/80" />
               </div>
-              <div className="flex items-center gap-1 text-[11px] font-mono text-brand-muted">
-                <Terminal className="h-3.5 w-3.5 text-brand-accent" />
-                <span>student.json</span>
+              
+              {/* Tabs */}
+              <div className="flex gap-1.5 self-stretch items-end">
+                <button
+                  onClick={() => setIsTerminal(false)}
+                  className={`px-3.5 py-1 text-[11px] font-mono rounded-t-lg border-t border-x transition-all duration-200 cursor-pointer ${
+                    !isTerminal
+                      ? 'bg-brand-card/60 text-brand-accent border-brand-border/50 font-bold'
+                      : 'bg-transparent text-brand-muted border-transparent hover:text-brand-text'
+                  }`}
+                >
+                  student.json
+                </button>
+                <button
+                  onClick={() => setIsTerminal(true)}
+                  className={`px-3.5 py-1 text-[11px] font-mono rounded-t-lg border-t border-x transition-all duration-200 cursor-pointer ${
+                    isTerminal
+                      ? 'bg-brand-card/60 text-brand-accent border-brand-border/50 font-bold'
+                      : 'bg-transparent text-brand-muted border-transparent hover:text-brand-text'
+                  }`}
+                >
+                  terminal.sh
+                </button>
               </div>
+              
               <div className="w-12" /> {/* Spacer */}
             </div>
 
-            {/* Code editor body */}
-            <div className="p-5 font-mono text-[11px] sm:text-xs text-left overflow-x-auto space-y-1.5 leading-relaxed">
-              <div>
-                <span className="text-pink-500">const</span>{' '}
-                <span className="text-blue-400">developer</span>{' '}
-                <span className="text-brand-text">=</span>{' '}
-                <span className="text-brand-text">{'{'}</span>
-              </div>
-              
-              <div className="pl-4">
-                <span className="text-orange-500">"name"</span>: <span className="text-emerald-400">"{profileData.name}"</span>,
-              </div>
-              
-              <div className="pl-4">
-                <span className="text-orange-500">"age"</span>: <span className="text-blue-400">{profileData.age}</span>,
-              </div>
+            {/* Code editor / Terminal body */}
+            {!isTerminal ? (
+              <div className="p-5 font-mono text-[11px] sm:text-xs text-left overflow-x-auto space-y-1.5 leading-relaxed min-h-[245px]">
+                <div>
+                  <span className="text-pink-500">const</span>{' '}
+                  <span className="text-blue-400">developer</span>{' '}
+                  <span className="text-brand-text">=</span>{' '}
+                  <span className="text-brand-text">{'{'}</span>
+                </div>
+                
+                <div className="pl-4">
+                  <span className="text-orange-500">"name"</span>: <span className="text-emerald-400">"{profileData.name}"</span>,
+                </div>
+                
+                <div className="pl-4">
+                  <span className="text-orange-500">"age"</span>: <span className="text-blue-400">{profileData.age}</span>,
+                </div>
 
-              <div className="pl-4">
-                <span className="text-orange-500">"school"</span>: <span className="text-emerald-400">"{profileData.school}"</span>,
-              </div>
+                <div className="pl-4">
+                  <span className="text-orange-500">"school"</span>: <span className="text-emerald-400">"{profileData.school}"</span>,
+                </div>
 
-              <div className="pl-4">
-                <span className="text-orange-500">"major"</span>: <span className="text-emerald-400">"{profileData.major}"</span>,
-              </div>
+                <div className="pl-4">
+                  <span className="text-orange-500">"major"</span>: <span className="text-emerald-400">"{profileData.major}"</span>,
+                </div>
 
-              <div className="pl-4">
-                <span className="text-orange-500">"focus"</span>: <span className="text-emerald-400">"Fullstack Engineering"</span>,
-              </div>
+                <div className="pl-4">
+                  <span className="text-orange-500">"focus"</span>: <span className="text-emerald-400">"Fullstack Engineering"</span>,
+                </div>
 
-              <div className="pl-4">
-                <span className="text-orange-500">"mainStack"</span>: <span className="text-brand-text">[</span>
-              </div>
-              <div className="pl-8">
-                {profileData.mainStack.map((stackName, index) => (
-                  <span key={stackName}>
-                    <span className="text-emerald-400">"{stackName}"</span>
-                    {index < profileData.mainStack.length - 1 ? ', ' : ''}
-                  </span>
-                ))}
-              </div>
-              <div className="pl-4">
-                <span className="text-brand-text">]</span>,
-              </div>
+                <div className="pl-4">
+                  <span className="text-orange-500">"mainStack"</span>: <span className="text-brand-text">[</span>
+                </div>
+                <div className="pl-8">
+                  {profileData.mainStack.map((stackName, index) => (
+                    <span key={stackName}>
+                      <span className="text-emerald-400">"{stackName}"</span>
+                      {index < profileData.mainStack.length - 1 ? ', ' : ''}
+                    </span>
+                  ))}
+                </div>
+                <div className="pl-4">
+                  <span className="text-brand-text">]</span>,
+                </div>
 
-              <div className="pl-4">
-                <span className="text-orange-500">"stats"</span>: <span className="text-brand-text">{'{'}</span>
-              </div>
-              <div className="pl-8">
-                <span className="text-orange-500">"yearsCoding"</span>: <span className="text-blue-400">1</span>,
-              </div>
-              <div className="pl-8">
-                <span className="text-orange-500">"projectsMade"</span>: <span className="text-blue-400">6</span>
-              </div>
-              <div className="pl-4">
-                <span className="text-brand-text">{'}'}</span>
-              </div>
+                <div className="pl-4">
+                  <span className="text-orange-500">"stats"</span>: <span className="text-brand-text">{'{'}</span>
+                </div>
+                <div className="pl-8">
+                  <span className="text-orange-500">"yearsCoding"</span>: <span className="text-blue-400">1</span>,
+                </div>
+                <div className="pl-8">
+                  <span className="text-orange-500">"projectsMade"</span>: <span className="text-blue-400">6</span>
+                </div>
+                <div className="pl-4">
+                  <span className="text-brand-text">{'}'}</span>
+                </div>
 
-              <div>
-                <span className="text-brand-text">{'}'};</span>
+                <div>
+                  <span className="text-brand-text">{'}'};</span>
+                </div>
               </div>
-            </div>
+            ) : (
+              <div className="p-5 font-mono text-[11px] sm:text-xs text-left overflow-y-auto space-y-2 leading-relaxed bg-black/45 text-emerald-400 min-h-[245px] max-h-[245px] flex flex-col justify-between">
+                <div className="overflow-y-auto flex-grow pr-1 space-y-1.5 no-scrollbar">
+                  {terminalHistory.map((item, idx) => (
+                    <div key={idx} className={item.type === 'input' ? 'text-brand-text/95 font-semibold' : 'text-emerald-400/90 whitespace-pre-wrap'}>
+                      {item.text}
+                    </div>
+                  ))}
+                  <div ref={terminalEndRef} />
+                </div>
+                
+                <form onSubmit={handleTerminalSubmit} className="flex items-center border-t border-brand-border/20 pt-2 mt-2">
+                  <span className="text-brand-accent font-semibold select-none mr-1.5">visitor@jovan:~$</span>
+                  <input
+                    type="text"
+                    value={terminalInput}
+                    onChange={(e) => setTerminalInput(e.target.value)}
+                    placeholder={t('hero.terminal_hint')}
+                    className="flex-grow bg-transparent border-none outline-none text-emerald-400 font-mono text-[11px] sm:text-xs py-0.5 focus:ring-0 placeholder:text-neutral-600"
+                    autoFocus
+                  />
+                </form>
+              </div>
+            )}
           </Card>
         </motion.div>
       </div>

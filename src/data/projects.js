@@ -9,7 +9,9 @@ export const projectsData = [
     githubUrl: 'https://github.com/AirelleJovan/Fashion-web',
     category: 'web',
     icon: Shirt,
-    accent: 'text-rose-500'
+    accent: 'text-rose-500',
+    featuresKey: 'projects.features_1',
+    challengesKey: 'projects.challenges_1'
   },
   {
     id: 2,
@@ -19,7 +21,9 @@ export const projectsData = [
     githubUrl: 'https://github.com/AirelleJovan/evoting',
     category: 'web',
     icon: CheckSquare,
-    accent: 'text-indigo-500'
+    accent: 'text-indigo-500',
+    featuresKey: 'projects.features_2',
+    challengesKey: 'projects.challenges_2'
   },
   {
     id: 3,
@@ -29,7 +33,9 @@ export const projectsData = [
     githubUrl: 'https://github.com/AirelleJovan/profil_diri_flutter',
     category: 'mobile',
     icon: Smartphone,
-    accent: 'text-sky-500'
+    accent: 'text-sky-500',
+    featuresKey: 'projects.features_3',
+    challengesKey: 'projects.challenges_3'
   },
   {
     id: 4,
@@ -39,7 +45,9 @@ export const projectsData = [
     githubUrl: 'https://github.com/AirelleJovan/tixid',
     category: 'web',
     icon: Ticket,
-    accent: 'text-amber-500'
+    accent: 'text-amber-500',
+    featuresKey: 'projects.features_4',
+    challengesKey: 'projects.challenges_4'
   },
   {
     id: 5,
@@ -49,7 +57,9 @@ export const projectsData = [
     githubUrl: 'https://github.com/AirelleJovan/aplikasi-tiket-konser',
     category: 'web',
     icon: Ticket,
-    accent: 'text-emerald-500'
+    accent: 'text-emerald-500',
+    featuresKey: 'projects.features_5',
+    challengesKey: 'projects.challenges_5'
   }
 ];
 

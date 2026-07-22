@@ -65,7 +65,7 @@ export const Certificates = () => {
                       {/* Zoom action overlay */}
                       <div className="absolute inset-0 bg-brand-bg/60 backdrop-blur-xs flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                         <button
-                          onClick={() => setSelectedImg({ url: cert.imageUrl, name: cert.title })}
+                          onClick={() => setSelectedImg({ url: cert.imageUrl, name: cert.title, roleDescKey: cert.roleDescKey })}
                           className="p-3 rounded-full border border-brand-border bg-brand-card text-brand-accent hover:text-brand-text hover:scale-110 transition-all cursor-pointer shadow-lg"
                         >
                           <ZoomIn className="h-4.5 w-4.5" />
@@ -151,9 +151,19 @@ export const Certificates = () => {
                       className="w-full h-full object-contain"
                     />
                   </div>
-                  <div className="px-6 py-4 bg-neutral-950 border-t border-neutral-800 text-left">
-                    <p className="text-xs font-bold text-brand-accent uppercase tracking-wider">Credential Showcase</p>
-                    <p className="text-sm font-semibold text-neutral-200 mt-1">{selectedImg.name}</p>
+                  <div className="px-6 py-4 bg-neutral-950 border-t border-neutral-800 text-left space-y-3">
+                    <div>
+                      <p className="text-xs font-bold text-brand-accent uppercase tracking-wider">Credential Showcase</p>
+                      <p className="text-sm font-semibold text-neutral-200 mt-1">{selectedImg.name}</p>
+                    </div>
+                    {selectedImg.roleDescKey && (
+                      <div className="pt-3 border-t border-neutral-800/80">
+                        <p className="text-[10px] font-bold text-brand-accent uppercase tracking-wider">Competency & Role</p>
+                        <p className="text-xs text-neutral-400 mt-1 leading-relaxed whitespace-pre-line">
+                          {t(selectedImg.roleDescKey)}
+                        </p>
+                      </div>
+                    )}
                   </div>
                 </div>
               </motion.div>

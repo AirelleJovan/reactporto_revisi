@@ -16,7 +16,8 @@
     "intro": "I am a 16 years old Software Development (PPL) student at SMK Wikrama Bogor. Focus on web and mobile app development to become a professional Fullstack Engineer.",
     "cta_projects": "View Projects",
     "cta_contact": "Contact Me",
-    "download_cv": "Download CV"
+    "download_cv": "Download CV",
+    "terminal_hint": "Type 'help' for commands, 'exit' to close."
   },
   "about": {
     "title": "About Me",
@@ -75,14 +76,25 @@
     "desc_5": "A concert ticket booking web application built using PHP.",
     "filter_all": "All",
     "filter_web": "Web App",
-    "filter_mobile": "Mobile App"
+    "filter_mobile": "Mobile App",
+    "features_1": "• Catalog Display\n• Shopping Cart Simulation\n• Admin Product Management",
+    "challenges_1": "Structuring database relationships and handling session states cleanly in native PHP.",
+    "features_2": "• Secure Candidate Voting\n• Real-time Result Charts\n• Token Code Generator\n• Voter Session Control",
+    "challenges_2": "Securing database queries from double voting and generating randomized secure tokens.",
+    "features_3": "• Clean Profile Layout\n• Custom Theme Toggling\n• Contact Redirections\n• Smooth Page Transitions",
+    "challenges_3": "Managing application state cleanly and adjusting UI components for different mobile screens.",
+    "features_4": "• Movie Catalog Dashboard\n• Interactive Seat Selector\n• Mock Checkout Flow",
+    "challenges_4": "Designing the interactive seat-selection matrix and linking it with state in Blade templates.",
+    "features_5": "• Concert Schedule Overview\n• Ticket Transaction Validation\n• Admin Transaction Logs",
+    "challenges_5": "Processing transactions sequentially to avoid overselling tickets and validating inputs."
   },
   "certificates": {
     "title": "Certifications",
     "subtitle": "Courses and competence awards I have earned during my journey",
     "tag_course": "Course",
     "tag_competition": "Competition",
-    "tag_workshop": "Workshop"
+    "tag_workshop": "Workshop",
+    "role_monsoonsim": "Role: Warehouse & Logistics Manager. Managed product inventory, procurement processes, inter-warehouse logistics, and planned stock purchasing to minimize holding costs and prevent stockouts."
   },
   "contact": {
     "title": "Contact Me",

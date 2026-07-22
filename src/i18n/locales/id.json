@@ -16,7 +16,8 @@
     "intro": "Saya adalah siswa jurusan Pengembangan Perangkat Lunak (PPL) di SMK Wikrama Bogor berusia 16 tahun. Berfokus mempelajari pengembangan aplikasi web dan mobile untuk menjadi seorang Fullstack Engineer.",
     "cta_projects": "Lihat Proyek",
     "cta_contact": "Hubungi Saya",
-    "download_cv": "Unduh CV"
+    "download_cv": "Unduh CV",
+    "terminal_hint": "Ketik 'help' untuk daftar perintah, 'exit' untuk menutup."
   },
   "about": {
     "title": "Tentang Saya",
@@ -75,14 +76,25 @@
     "desc_5": "Aplikasi tiket konser menggunakan PHP.",
     "filter_all": "Semua",
     "filter_web": "Aplikasi Web",
-    "filter_mobile": "Aplikasi Mobile"
+    "filter_mobile": "Aplikasi Mobile",
+    "features_1": "• Tampilan Katalog Produk\n• Simulasi Keranjang Belanja\n• Manajemen Produk oleh Admin",
+    "challenges_1": "Menyusun relasi database dan menangani state session secara rapi menggunakan PHP Native.",
+    "features_2": "• Pemungutan Suara Kandidat Aman\n• Grafik Hasil Voting Real-Time\n• Pembuat Kode Token Unik\n• Kontrol Sesi Pemilih",
+    "challenges_2": "Mengamankan query database dari pemilihan ganda dan menghasilkan token acak yang aman.",
+    "features_3": "• Desain Profil Bersih & Responsif\n• Tombol Pengubah Tema Kustom\n• Pengalihan Link Kontak Mulus\n• Animasi Transisi Halaman",
+    "challenges_3": "Mengelola state aplikasi secara rapi dan menyesuaikan tata letak komponen untuk berbagai ukuran layar mobile.",
+    "features_4": "• Dasbor Katalog Film\n• Pemilihan Kursi Bioskop Interaktif\n• Simulasi Alur Pembayaran/Checkout",
+    "challenges_4": "Merancang matriks pemilihan kursi interaktif dan menghubungkannya dengan state pada template Laravel Blade.",
+    "features_5": "• Jadwal Konser Terbaru\n• Validasi Transaksi Tiket\n• Riwayat Log Transaksi Admin",
+    "challenges_5": "Memproses transaksi secara berurutan (*sequential*) untuk mencegah kelebihan penjualan tiket dan validasi input data."
   },
   "certificates": {
     "title": "Sertifikasi",
     "subtitle": "Kursus dan penghargaan kompetensi yang saya raih selama belajar",
     "tag_course": "Kursus",
     "tag_competition": "Kompetisi",
-    "tag_workshop": "Workshop"
+    "tag_workshop": "Workshop",
+    "role_monsoonsim": "Peran: Warehouse & Logistics Manager. Mengelola inventaris barang, pengadaan (procurement) stok, logistik antar-gudang, serta merencanakan pembelian barang guna meminimalkan biaya penyimpanan (holding cost) dan mencegah kehabisan stok (stockout)."
   },
   "contact": {
     "title": "Hubungi Saya",

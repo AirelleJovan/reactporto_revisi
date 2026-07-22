@@ -5,6 +5,7 @@ import { GithubIcon as Github } from '../ui/SocialIcons';
 import { motion, AnimatePresence } from 'framer-motion';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
+import Modal from '../ui/Modal';
 import { projectsData } from '../../data/projects';
 
 export const Projects = () => {
@@ -14,6 +15,7 @@ export const Projects = () => {
   const INITIAL_VISIBLE_COUNT = 5;
   const [visibleCount, setVisibleCount] = useState(INITIAL_VISIBLE_COUNT);
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [selectedProject, setSelectedProject] = useState(null);
 
   const filteredProjects = selectedCategory === 'all'
     ? projectsData
@@ -96,7 +98,10 @@ export const Projects = () => {
                   transition={{ duration: 0.4, delay: idx * 0.05 }}
                   className="w-full flex"
                 >
-                  <Card className="w-full flex flex-col justify-between border-brand-border bg-brand-card/30 backdrop-blur-md p-6 relative group overflow-hidden">
+                  <Card
+                    onClick={() => setSelectedProject(project)}
+                    className="w-full flex flex-col justify-between border-brand-border bg-brand-card/30 backdrop-blur-md p-6 relative group overflow-hidden cursor-pointer select-none hover:border-brand-hover-border/50 transition-all duration-300"
+                  >
                     {/* Background accent hover glow */}
                     <div className="absolute top-0 right-0 w-24 h-24 bg-brand-accent/5 rounded-full filter blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
 
@@ -111,6 +116,7 @@ export const Projects = () => {
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
                           className="p-2 rounded-lg border border-brand-border/60 text-brand-muted hover:text-brand-accent hover:border-brand-accent/40 bg-brand-card transition-all cursor-pointer"
                           aria-label={`View ${t(project.titleKey)} Github`}
                         >
@@ -165,6 +171,93 @@ export const Projects = () => {
             </Button>
           </motion.div>
         )}
+        {/* Project Detail Modal */}
+        <Modal
+          isOpen={!!selectedProject}
+          onClose={() => setSelectedProject(null)}
+          className="max-w-xl"
+        >
+          {selectedProject && (
+            <div className="space-y-6 text-left p-2 sm:p-4">
+              {/* Header */}
+              <div className="flex items-center gap-3">
+                <div className={`p-3 rounded-2xl bg-brand-border/30 border border-brand-border/15 ${selectedProject.accent}`}>
+                  {React.createElement(selectedProject.icon, { className: "h-6 w-6" })}
+                </div>
+                <div>
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-brand-accent bg-brand-accent/10 border border-brand-accent/15 px-2.5 py-0.5 rounded-md">
+                    {selectedProject.category === 'web' ? 'Web Application' : 'Mobile Application'}
+                  </span>
+                  <h3 className="text-xl font-bold font-display text-brand-text mt-1 leading-snug">
+                    {t(selectedProject.titleKey)}
+                  </h3>
+                </div>
+              </div>
+
+              {/* Description */}
+              <div className="space-y-2">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-brand-muted">
+                  About Project
+                </h4>
+                <p className="text-sm text-brand-text leading-relaxed">
+                  {t(selectedProject.descKey)}
+                </p>
+              </div>
+
+              {/* Features */}
+              <div className="space-y-2">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-brand-muted">
+                  Key Features
+                </h4>
+                <p className="text-sm text-brand-muted leading-relaxed whitespace-pre-line">
+                  {t(selectedProject.featuresKey)}
+                </p>
+              </div>
+
+              {/* Challenges */}
+              <div className="space-y-2">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-brand-muted">
+                  Development Challenges
+                </h4>
+                <p className="text-sm text-brand-muted leading-relaxed">
+                  {t(selectedProject.challengesKey)}
+                </p>
+              </div>
+
+              {/* Technologies */}
+              <div className="space-y-2.5">
+                <h4 className="text-xs font-bold uppercase tracking-wider text-brand-muted">
+                  Tech Stack
+                </h4>
+                <div className="flex flex-wrap gap-2">
+                  {selectedProject.tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="px-3 py-1 rounded-xl bg-brand-border/20 border border-brand-border/10 text-xs font-semibold text-brand-muted/95"
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Action Buttons */}
+              <div className="flex gap-4 pt-4 border-t border-brand-border/30 mt-6">
+                <a
+                  href={selectedProject.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-grow sm:flex-grow-0"
+                >
+                  <Button className="w-full sm:w-auto gap-2 text-xs py-2.5 px-6 shadow-md shadow-brand-accent/10">
+                    <Github className="h-4.5 w-4.5" />
+                    {t('projects.github')}
+                  </Button>
+                </a>
+              </div>
+            </div>
+          )}
+        </Modal>
       </div>
     </section>
   );
