@@ -6,6 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
 import Modal from '../ui/Modal';
+import Tilt from '../ui/Tilt';
 import { projectsData } from '../../data/projects';
 
 export const Projects = () => {
@@ -98,10 +99,11 @@ export const Projects = () => {
                   transition={{ duration: 0.4, delay: idx * 0.05 }}
                   className="w-full flex"
                 >
-                  <Card
-                    onClick={() => setSelectedProject(project)}
-                    className="w-full flex flex-col justify-between border-brand-border bg-brand-card/30 backdrop-blur-md p-6 relative group overflow-hidden cursor-pointer select-none hover:border-brand-hover-border/50 transition-all duration-300"
-                  >
+                  <Tilt className="w-full flex">
+                    <Card
+                      onClick={() => setSelectedProject(project)}
+                      className="w-full flex flex-col justify-between border-brand-border bg-brand-card/30 backdrop-blur-md p-6 relative group overflow-hidden cursor-pointer select-none hover:border-brand-hover-border/50 transition-all duration-300"
+                    >
                     {/* Background accent hover glow */}
                     <div className="absolute top-0 right-0 w-24 h-24 bg-brand-accent/5 rounded-full filter blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
 
@@ -147,7 +149,8 @@ export const Projects = () => {
                       ))}
                     </div>
                   </Card>
-                </motion.div>
+                </Tilt>
+              </motion.div>
               );
             })}
           </AnimatePresence>

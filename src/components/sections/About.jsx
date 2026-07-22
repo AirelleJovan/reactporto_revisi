@@ -4,6 +4,7 @@ import { Calendar, Award, BookOpen, MapPin, GraduationCap, Globe, Code2, Downloa
 import { motion } from 'framer-motion';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
+import AnimatedCounter from '../ui/AnimatedCounter';
 import { profileData } from '../../data/profile';
 
 export const About = () => {
@@ -157,7 +158,7 @@ export const About = () => {
               <div className="space-y-2">
                 <h3 className="text-xl font-bold font-display text-brand-text">{profileData.name}</h3>
                 <p className="text-[10px] font-bold text-brand-accent uppercase tracking-widest bg-brand-accent/10 px-3 py-1 rounded-lg border border-brand-accent/10 inline-block">
-                  PPL Wikrama Student
+                  RPL Wikrama Student
                 </p>
               </div>
 
@@ -166,11 +167,15 @@ export const About = () => {
               {/* Bio Highlights / Quick Stats */}
               <div className="w-full grid grid-cols-2 gap-4">
                 <div className="p-3.5 rounded-xl bg-brand-border/20 border border-brand-border/10 text-center">
-                  <span className="block text-2xl font-bold font-display text-brand-accent">{profileData.yearsCoding}</span>
+                  <span className="block text-2xl font-bold font-display text-brand-accent">
+                    <AnimatedCounter value={profileData.yearsCoding} />
+                  </span>
                   <span className="text-[10px] uppercase font-semibold text-brand-muted tracking-wider">Years Coding</span>
                 </div>
                 <div className="p-3.5 rounded-xl bg-brand-border/20 border border-brand-border/10 text-center">
-                  <span className="block text-2xl font-bold font-display text-brand-accent">{profileData.projectsCount}</span>
+                  <span className="block text-2xl font-bold font-display text-brand-accent">
+                    <AnimatedCounter value={profileData.projectsCount} />
+                  </span>
                   <span className="text-[10px] uppercase font-semibold text-brand-muted tracking-wider">Projects Made</span>
                 </div>
               </div>

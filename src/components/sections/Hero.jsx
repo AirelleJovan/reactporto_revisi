@@ -6,6 +6,7 @@ import { motion } from 'framer-motion';
 import Button from '../ui/Button';
 import TypingEffect from '../ui/TypingEffect';
 import Card from '../ui/Card';
+import AnimatedCounter from '../ui/AnimatedCounter';
 import { profileData } from '../../data/profile';
 
 export const Hero = () => {
@@ -37,13 +38,17 @@ export const Hero = () => {
         response = `Available commands:\n  about    - Introduction about Jovan\n  skills   - Main developer tech stack\n  projects - Showcase of built applications\n  clear    - Clear terminal screen\n  exit     - Switch back to JSON code view`;
         break;
       case 'about':
-        response = `Airell Jovan Taruna Sembiring. 16 y/o student at SMK Wikrama Bogor majoring in Software Development (PPL). Aspiring Fullstack Engineer specializing in Flutter & React.`;
+        response = `Airell Jovan Taruna Sembiring. 16 y/o student at SMK Wikrama Bogor majoring in Software Engineering (RPL). Aspiring Fullstack Engineer specializing in Flutter & React.`;
         break;
       case 'skills':
         response = `Main Tech Stacks:\n  • Mobile    : Flutter, Dart\n  • Frontend  : React, HTML5/CSS3, JavaScript (ES6+)\n  • Backend   : Laravel, Express JS, MySQL, REST API\n  • Tools     : Git/GitHub, VS Code, Figma, Vite`;
         break;
       case 'projects':
         response = `Projects Built:\n  1. Fashion Web (PHP, HTML5, CSS3, MySQL)\n  2. Voting App (Laravel, Blade, Tailwind CSS)\n  3. Profil Diri (Flutter, Dart)\n  4. Tix ID (Laravel, Blade, Bootstrap)\n  5. Tiket Konser (PHP, Vanilla CSS, JS)`;
+        break;
+      case 'matrix':
+      case 'rpl':
+        response = `Initializing Matrix stream...\n01010010 01010000 01001100 01010010\n01101101 01100001 01110100 01110010\n01101001 01111000 00100000 01100001\n01100011 01110100 01101001 01110110\n01100101 00100001\n\n[Matrix protocol active! Tip: Try typing 'matrix' or 'rpl' on your keyboard anywhere on the page!]`;
         break;
       case 'clear':
         setTerminalHistory([]);
@@ -174,17 +179,21 @@ export const Hero = () => {
             className="grid grid-cols-3 gap-4 w-full pt-6 border-t border-brand-border/60"
           >
             <div className="space-y-1">
-              <div className="flex items-center gap-1 text-brand-accent">
+              <div className="flex items-center gap-1 text-brand-accent font-bold font-display text-base sm:text-lg">
                 <Code2 className="h-4 w-4" />
-                <span className="text-base sm:text-lg font-bold font-display text-brand-text">{profileData.yearsCoding} Year</span>
+                <span className="text-brand-text">
+                  <AnimatedCounter value={profileData.yearsCoding} /> Year
+                </span>
               </div>
               <p className="text-[10px] sm:text-xs text-brand-muted font-medium">Coding Experience</p>
             </div>
             
             <div className="space-y-1">
-              <div className="flex items-center gap-1 text-brand-accent">
+              <div className="flex items-center gap-1 text-brand-accent font-bold font-display text-base sm:text-lg">
                 <Briefcase className="h-4 w-4" />
-                <span className="text-base sm:text-lg font-bold font-display text-brand-text">{profileData.projectsCount} Apps</span>
+                <span className="text-brand-text">
+                  <AnimatedCounter value={profileData.projectsCount} /> Apps
+                </span>
               </div>
               <p className="text-[10px] sm:text-xs text-brand-muted font-medium">Projects Built</p>
             </div>

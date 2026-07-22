@@ -8,12 +8,12 @@
   "hero": {
     "greeting": "Halo, saya",
     "role_typing": [
-      "Siswa PPL SMK Wikrama",
+      "Siswa RPL SMK Wikrama",
       "Fullstack Student",
       "Calon Fullstack Engineer",
       "Antusias Flutter & React"
     ],
-    "intro": "Saya adalah siswa jurusan Pengembangan Perangkat Lunak (PPL) di SMK Wikrama Bogor berusia 16 tahun. Berfokus mempelajari pengembangan aplikasi web dan mobile untuk menjadi seorang Fullstack Engineer.",
+    "intro": "Saya adalah siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK Wikrama Bogor berusia 16 tahun. Berfokus mempelajari pengembangan aplikasi web dan mobile untuk menjadi seorang Fullstack Engineer.",
     "cta_projects": "Lihat Proyek",
     "cta_contact": "Hubungi Saya",
     "download_cv": "Unduh CV",
@@ -23,12 +23,12 @@
     "title": "Tentang Saya",
     "subtitle": "Profil & Perjalanan Pendidikan",
     "greeting": "Hi, Saya Jovan!",
-    "bio_1": "Nama saya Airell Jovan Taruna Sembiring, seorang siswa SMK Wikrama Bogor berusia 16 tahun yang mengambil jurusan Pengembangan Perangkat Lunak (PPL). Saya bertekad untuk berkembang menjadi seorang Fullstack Engineer professional.",
+    "bio_1": "Nama saya Airell Jovan Taruna Sembiring, seorang siswa SMK Wikrama Bogor berusia 16 tahun yang mengambil jurusan Rekayasa Perangkat Lunak (RPL). Saya bertekad untuk berkembang menjadi seorang Fullstack Engineer professional.",
     "bio_2": "Dengan lebih dari 1 tahun pengalaman coding aktif, saya telah menyelesaikan berbagai proyek aplikasi web dan mobile. Saya menyukai tantangan dalam merancang antarmuka yang bersih sekaligus membangun backend yang handal.",
     "school_info": "Sekolah",
     "school_name": "SMK Wikrama Bogor",
     "major_info": "Jurusan",
-    "major_name": "Pengembangan Perangkat Lunak (PPL)",
+    "major_name": "Rekayasa Perangkat Lunak (RPL)",
     "location_info": "Lokasi",
     "location_name": "Bogor, Indonesia",
     "age_info": "Umur",
@@ -39,7 +39,7 @@
     "timeline_2_title": "SEKOLAH MENENGAH PERTAMA DIAN HARAPAN BOGOR",
     "timeline_2_desc": "Pendidikan sekolah menengah pertama. Aktif mengikuti kegiatan sekolah dan pembelajaran.",
     "timeline_3_title": "SEKOLAH MENENGAH KEJURUAN WIKRAMA BOGOR",
-    "timeline_3_desc": "Pendidikan sekolah menengah kejuruan jurusan Pengembangan Perangkat Lunak (PPL). Fokus belajar Frontend & Fullstack.",
+    "timeline_3_desc": "Pendidikan sekolah menengah kejuruan jurusan Rekayasa Perangkat Lunak (RPL). Fokus belajar Frontend & Fullstack.",
     "languages_title": "Bahasa yang Dikuasai",
     "languages": {
       "id": "Bahasa Indonesia",
@@ -116,7 +116,7 @@
     "web3_error": "Gagal mengirim pesan. Silakan coba kembali."
   },
   "footer": {
-    "built_with": "Didesain & dibangun oleh Airell Jovan. Wikrama PPL Student.",
+    "built_with": "Didesain & dibangun oleh Airell Jovan. Wikrama RPL Student.",
     "rights": "Hak Cipta Dilindungi."
   },
   "notfound": {

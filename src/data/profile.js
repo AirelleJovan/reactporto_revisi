@@ -2,7 +2,7 @@ export const profileData = {
   name: "Airell Jovan",
   age: 16,
   school: "SMK Wikrama Bogor",
-  major: "Pengembangan Perangkat Lunak (PPL)",
+  major: "Rekayasa Perangkat Lunak (RPL)",
   location: "Bogor, Indonesia",
   avatarUrl: "https://avatars.githubusercontent.com/u/191819859?s=400&u=8dc8e64ebda6a1c4959f8f594b04bc1d52f336fc&v=4",
   githubUrl: "https://github.com/AirelleJovan",

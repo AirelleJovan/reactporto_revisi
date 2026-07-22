@@ -5,6 +5,7 @@ import useEmblaCarousel from 'embla-carousel-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Card from '../ui/Card';
 import Button from '../ui/Button';
+import Tilt from '../ui/Tilt';
 import { certificatesData } from '../../data/certificates';
 
 export const Certificates = () => {
@@ -53,7 +54,8 @@ export const Certificates = () => {
             <div className="flex gap-6">
               {certificatesData.map((cert) => (
                 <div key={cert.id} className="flex-none w-full sm:w-[50%] md:w-[33.333%] min-w-0">
-                  <Card className="h-full flex flex-col justify-between border-brand-border bg-brand-card/30 backdrop-blur-md p-0 overflow-hidden relative group">
+                  <Tilt className="h-full flex flex-col">
+                    <Card className="h-full flex flex-col justify-between border-brand-border bg-brand-card/30 backdrop-blur-md p-0 overflow-hidden relative group w-full">
                     {/* Image visual wrapper */}
                     <div className="relative h-44 overflow-hidden bg-brand-border/20 border-b border-brand-border/30">
                       <img
@@ -94,7 +96,8 @@ export const Certificates = () => {
                       </div>
                     </div>
                   </Card>
-                </div>
+                </Tilt>
+              </div>
               ))}
             </div>
           </div>

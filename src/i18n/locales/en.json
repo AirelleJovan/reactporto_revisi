@@ -13,7 +13,7 @@
       "Aspiring Fullstack Engineer",
       "Flutter & React Enthusiast"
     ],
-    "intro": "I am a 16 years old Software Development (PPL) student at SMK Wikrama Bogor. Focus on web and mobile app development to become a professional Fullstack Engineer.",
+    "intro": "I am a 16 years old Software Engineering (RPL) student at SMK Wikrama Bogor. Focus on web and mobile app development to become a professional Fullstack Engineer.",
     "cta_projects": "View Projects",
     "cta_contact": "Contact Me",
     "download_cv": "Download CV",
@@ -23,12 +23,12 @@
     "title": "About Me",
     "subtitle": "My Profile & Educational Journey",
     "greeting": "Hi, I'm Jovan!",
-    "bio_1": "My name is Airell Jovan Taruna Sembiring, a 16 years old Software Development (PPL) student at SMK Wikrama Bogor. I am driven to learn and grow into a professional Fullstack Engineer.",
+    "bio_1": "My name is Airell Jovan Taruna Sembiring, a 16 years old Software Engineering (RPL) student at SMK Wikrama Bogor. I am driven to learn and grow into a professional Fullstack Engineer.",
     "bio_2": "With over 1 year of active coding experience, I have built various web and mobile applications. I enjoy the challenges of designing clean UI and establishing reliable backend services.",
     "school_info": "School",
     "school_name": "SMK Wikrama Bogor",
     "major_info": "Major",
-    "major_name": "Software Development (PPL)",
+    "major_name": "Software Engineering (RPL)",
     "location_info": "Location",
     "location_name": "Bogor, Indonesia",
     "age_info": "Age",
@@ -39,7 +39,7 @@
     "timeline_2_title": "SEKOLAH MENENGAH PERTAMA DIAN HARAPAN BOGOR",
     "timeline_2_desc": "Junior high school education. Active involvement in school activities and studies.",
     "timeline_3_title": "SEKOLAH MENENGAH KEJURUAN WIKRAMA BOGOR",
-    "timeline_3_desc": "Vocational high school majoring in Software Development (PPL). Focusing on Frontend & Fullstack development.",
+    "timeline_3_desc": "Vocational high school majoring in Software Engineering (RPL). Focusing on Frontend & Fullstack development.",
     "languages_title": "Languages Spoken",
     "languages": {
       "id": "Indonesian",
@@ -116,7 +116,7 @@
     "web3_error": "Failed to send message. Please try again."
   },
   "footer": {
-    "built_with": "Designed & built by Airell Jovan. Wikrama PPL Student.",
+    "built_with": "Designed & built by Airell Jovan. Wikrama RPL Student.",
     "rights": "All Rights Reserved."
   },
   "notfound": {
